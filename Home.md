@@ -1,0 +1,1 @@
+Welcome to the DST-PigVillage-Mod wiki! This project is a mod for Don't Stave Together. The main features are extended from ["pigman"](http://dontstarve.wikia.com/wiki/Pig) of the vanilla game. The mod adds several creatures and items to build a pigman's village.
